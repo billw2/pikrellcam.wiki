@@ -1,5 +1,3 @@
-# Motion Detection
-
 The Pi camera gives us vectors, so PiKrellCam processes vectors and does
 not treat them as if they were scalars.  The interesting result is that
 detecting motion gets reduced to object position and movement detection.
