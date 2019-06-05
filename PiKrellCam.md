@@ -1,5 +1,3 @@
-# PiKrellCam
-
 PiKrellCam is an audio/video recording motion detect program with an OSD web
 interface that detects motion using the Raspberry Pi camera motion vectors.
 Audio can be optionally recorded if a USB sound card + microphone is connected.
